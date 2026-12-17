@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Academy Builder"
+  short_description: "Build a practical member academy from your brief"
+  default_prompt: "Use $ai-academy-builder to turn my Academy brief and reference platform into a working, tested member portal."
