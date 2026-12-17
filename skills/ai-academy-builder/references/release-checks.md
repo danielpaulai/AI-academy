@@ -2,6 +2,8 @@
 
 Use checks that exercise real behavior. A compile or a mocked provider response does not prove a live membership integration.
 
+Apply the checks relevant to the delivered milestone. Do not expand a small preview into a complete paid platform merely to satisfy this list; report excluded and unverified flows explicitly.
+
 ## Member journey
 
 1. Enter a clearly labelled preview, or authenticate through the configured real login.

@@ -8,6 +8,8 @@ Help a busy member learn useful AI skills, apply them to everyday work and build
 
 ## Essential surfaces
 
+These describe the intended product, not a mandatory checklist for every request. Scope the current build to the user's goal. A first private preview can focus on the dashboard, a complete learning path, session details and one practical challenge; add search, tools and operations depth when they serve the requested milestone.
+
 | Surface | A useful, working result |
 | --- | --- |
 | My Academy | A clear next action, real learning progress, next published session and current challenge. |
@@ -34,7 +36,7 @@ The latest launch discussion supports a first month free, then **$49 per month**
 
 Do not turn older proposals into enabled annual plans, higher membership tiers or certification promises. An extra promotional month was discussed ambiguously; it requires an explicit policy. Each membership has its own trial/access dates rather than one hard-coded date for all members.
 
-Historical sample session dates from the discussion were 22 December 2026 and 6 January 2027, 12:00–13:30 Europe/Helsinki. These are not reusable future dates or proof of a booked meeting. Use them only in a clearly labelled historical preview, or replace them with a verified current schedule.
+Sample session dates from the discussion were 22 December 2026 and 6 January 2027, 12:00–13:30 Europe/Helsinki. Whether those dates are past or future depends on when the skill is used. They are not reusable cohort dates or proof of a booked meeting. Label them as unconfirmed discussion examples, or replace them with a verified current schedule.
 
 ## Roles
 
